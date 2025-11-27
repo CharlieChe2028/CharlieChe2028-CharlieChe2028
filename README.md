@@ -1,4 +1,3 @@
-# CharlieChe2028-CharlieChe2028
 # Hi, I'm Charlie 👋
 
 I'm an Economics student at NYU interested in:
